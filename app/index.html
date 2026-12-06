@@ -1757,7 +1757,7 @@ const DX=(()=>{
 document.addEventListener("click",e=>{ if(e.target.closest("[data-dxgo]")){ e.stopPropagation(); DX.open(); } },true);
 document.body.insertAdjacentHTML("beforeend",`<button class="dxfab" type="button" data-dxgo="1" aria-label="Open Swipe mode">${ic("cards","s")}Swipe</button>`);
 const dxHash=()=>{ const h=location.hash; if(h==="#swipe"||h.startsWith("#swipe?")) return h.slice(7); return null; };
-if(dxHash()!=null) DX.open(dxHash());
+if(dxHash()!=null) DX.open(dxHash()); const adHash=()=>{ const h=location.hash; return h.startsWith("#ad=")?decodeURIComponent(h.slice(4)):null; }; const openAdHash=()=>{ const id=adHash(); if(!id) return; const r=byId(id); if(r) select(r); }; setTimeout(openAdHash,300); addEventListener("hashchange",openAdHash);
 addEventListener("hashchange",()=>{ const q=dxHash(); if(q!=null) DX.open(q); });
 window.render(true);
 
