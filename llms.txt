@@ -1,6 +1,6 @@
 # Law Firm Ad Library
 
-> Free library of 2,504 real ads from 64 law firms, focused on US immigration firms. Research only, with no spend or results data.
+> Free library of 3,427 real ads from 223 law firms, focused on US immigration firms. Research only, with no spend or results data.
 
 ## Pages
 - [Deportation Defense](https://library.rocketlaunchmedia.com/deportation-defense-ads/)
